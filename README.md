@@ -1,22 +1,49 @@
 # Perfume Atelier
 
-Site e-commerce / vitrine pour une boutique de parfums, réalisé avec Laravel, Inertia.js et Vue.js.
+**Proposition de site e-commerce dédié à l'univers des parfums Christian Dior** — vitrine et boutique en ligne mettant en valeur la marque et sa gamme de fragrances.
+
+---
+
+## À propos du projet
+
+Perfume Atelier est une maquette fonctionnelle de site web pour une boutique de parfums inspirée de l’univers **Christian Dior** : identité visuelle soignée, mise en avant des produits et expérience utilisateur adaptée au luxe et à la parfumerie.
+
+---
+
+## Points forts
+
+- **Design premium** : charte graphique et thème visuel inspirés de l’univers Dior (couleurs, typographie, mise en page)
+- **Expérience fluide** : navigation intuitive, pages dédiées (boutique, blog, à propos, contact) et tunnel de commande
+- **Stack moderne** : Laravel + Vue.js + Inertia.js pour des pages réactives sans rechargement complet
+- **Responsive** : interface adaptée desktop, tablette et mobile
+- **Performance** : build avec Vite, assets optimisés
+- **Code maintenable** : structure Laravel claire, composants Vue réutilisables, séparation des responsabilités
+
+---
+
+## Technologies utilisées
+
+| Domaine        | Technologies |
+|----------------|--------------|
+| **Backend**    | PHP 8.2+, [Laravel](https://laravel.com) |
+| **Frontend**   | [Vue.js](https://vuejs.org), [Inertia.js](https://inertiajs.com) |
+| **Build & assets** | [Vite](https://vitejs.dev), npm |
+| **Styles**     | CSS (thème Dior personnalisé) |
+| **Outils**     | Composer, Artisan |
+
+---
 
 ## Fonctionnalités
 
-- **Accueil** : page d’accueil avec mise en avant des produits
-- **Boutique** : catalogue produits avec détail (fiche produit)
-- **Blog** : liste d’articles et page détail d’un article
-- **À propos** : présentation de la marque / histoire
+- **Accueil** : hero, mise en avant des produits phares
+- **Boutique** : catalogue parfums, fiches produit détaillées
+- **Blog** : liste d’articles, page détail d’article
+- **À propos** : histoire de la marque, vidéo
 - **Contact** : formulaire de contact
 - **Checkout** : tunnel de commande
 - **Pages légales** : mentions légales, politique de confidentialité, CGV
 
-## Stack technique
-
-- **Backend** : [Laravel](https://laravel.com)
-- **Frontend** : [Vue.js](https://vuejs.org) + [Inertia.js](https://inertiajs.com)
-- **Build** : [Vite](https://vitejs.dev)
+---
 
 ## Prérequis
 
@@ -38,7 +65,7 @@ Site e-commerce / vitrine pour une boutique de parfums, réalisé avec Laravel, 
    composer install
    ```
 
-3. **Configurer l’environnement**
+3. **Configurer l'environnement**
    ```bash
    cp .env.example .env
    php artisan key:generate
@@ -67,13 +94,17 @@ Site e-commerce / vitrine pour une boutique de parfums, réalisé avec Laravel, 
    ```
    Ouvrir [http://localhost:8000](http://localhost:8000).
 
+---
+
 ## Structure du projet
 
 - `app/Http/Controllers/` — Contrôleurs (Home, Shop, Blog, Contact, Checkout, etc.)
 - `resources/js/Pages/` — Pages Vue (Inertia)
 - `resources/js/components/` — Composants Vue réutilisables
-- `resources/css/` — Feuilles de style
+- `resources/css/` — Feuilles de style (dont thème Dior)
 - `routes/web.php` — Routes de l’application
+
+---
 
 ## Licence
 
