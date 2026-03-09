@@ -1,0 +1,266 @@
+/* About – charte graphique : #211e1e, #b6836e, #f6f6f6, Poppins, Open Sans */
+.about-hero {
+    background-image: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ), url('/assets/img/about/bg-about.webp');
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+}
+.about-hero h1 ,
+.about-hero p {
+    color: #fff;
+    text-align: center;
+}
+/* ---------- Page engagement (inspirée Dior commitment, adaptée charte) ---------- */
+.cardCommitment {
+    width: 100%;
+}
+
+.cardCommitment .card-header svg {
+    width: 50px !important;
+    height: 50px !important;
+    stroke-width: 2px !important;
+    color: #b6836e;
+}
+
+.cardCommitment h3 {
+   font-family: "Open Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #211e1e;
+    margin-bottom: 0.75rem;
+}
+
+.cardCommitment p {
+    font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #464646;
+    margin-bottom: 0;
+}
+
+@media(max-width:1024px) {
+    .cardCommitment h3 {
+        font-size: 18px;
+    }
+
+    .cardCommitment p {
+        font-size: 14px;
+    }
+}
+
+@media(max-width:768px) {
+    .cardCommitment h3 {
+        font-size: 16px;
+    }
+
+    .cardCommitment p {
+        font-size: 12px;
+    }
+}
+
+@media(max-width:768px) {
+    .cardCommitment h3 {
+        font-size: 14px;
+    }
+}
+
+.commitment-quote-link {
+    display: inline-block;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #b6836e;
+    margin-top: 0.5rem;
+}
+
+.commitment-quote-link:hover {
+    color: #211e1e;
+}
+
+/* Sections détail par engagement (contenu Dior) */
+.commitment-detail-section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.commitment-detail-alt {
+    background: #f6f6f6;
+}
+
+.commitment-detail-text {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #464646;
+}
+
+.commitment-detail-text.small {
+    font-size: 14px;
+}
+
+.commitment-goal {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    color: #211e1e;
+    font-weight: 500;
+}
+
+.commitment-subtitle {
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #211e1e;
+}
+
+.commitment-subtitle-desc {
+    font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    color: #b6836e;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.commitment-stat {
+    background: #fff;
+    border: 2px solid #f0ebe3;
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.commitment-stat-number {
+    display: block;
+    font-family: "Poppins", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #b6836e;
+}
+
+.commitment-stat-label {
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+    color: #464646;
+}
+
+.commitment-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.commitment-list li {
+    font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #464646;
+    margin-bottom: 0.75rem;
+    padding-left: 1.25rem;
+    position: relative;
+}
+
+.commitment-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.5rem;
+    width: 6px;
+    height: 6px;
+    background: #b6836e;
+    border-radius: 50%;
+}
+
+.commitment-product-card {
+    border: 2px solid #f6f6f6;
+    border-radius: 25px 25px 0 25px;
+    transition: border-color 0.2s ease;
+}
+
+.commitment-product-card:hover {
+    border-color: #b6836e;
+}
+
+.commitment-product-title {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #211e1e;
+    margin-bottom: 0.5rem;
+}
+
+.page-label {
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #211e1e;
+}
+
+.page-divider {
+    width: 50px;
+    height: 1px;
+    background: #211e1e;
+}
+
+.story-img {
+    border-radius: 0 0 31px 31px;
+    border: 2px solid #f6f6f6;
+}
+
+.textContent p {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 30px;
+    color: #494949;
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 1024px) {
+    .textContent p {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .textContent p {
+        font-size: 12px;
+    }
+}
+
+/* Citation section Nos valeurs */
+.about-quote {
+    margin: 0;
+    padding: 2rem 1.5rem;
+    background: #f6f6f6;
+    border-radius: 30px;
+}
+
+.about-quote-text {
+    font-family: "Open Sans", sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.7;
+    color: #211e1e;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+.about-quote-author {
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    color: #211e1e;
+}
+
+.about-quote-role {
+    font-size: 0.9rem;
+    color: #464646;
+    font-weight: 400;
+}

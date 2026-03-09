@@ -1,0 +1,198 @@
+/* ========== Blog detail page – classes adaptées à details blog ========== */
+
+.page-label {
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #211e1e;
+}
+
+.page-divider {
+    width: 50px;
+    height: 1px;
+    background: #211e1e;
+}
+
+/* ---------- Section images (gauche) ---------- */
+.blog-detail-images {
+    position: sticky;
+    top: 100px;
+}
+
+.blog-main-image {
+    width: 100%;
+    border-radius: 0;
+    border: 2px solid #f6f6f6;
+    background: #fff;
+    height: 400px;
+    object-fit: cover;
+}
+
+.blog-thumbnails {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.blog-detail-images .thumbnail {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 2px solid #f6f6f6;
+    transition: border-color 0.2s ease, opacity 0.2s ease;
+    opacity: 0.85;
+}
+
+.blog-detail-images .thumbnail:hover,
+.blog-detail-images .thumbnail.active {
+    border-color: #b6836e;
+    opacity: 1;
+}
+
+/* ---------- Section métadonnées (droite) ---------- */
+.blog-detail-meta {
+    padding-left: 2rem;
+}
+
+.article-title {
+    font-family: "Poppins", sans-serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #b6836e;
+    line-height: 1.2;
+    margin-bottom: 0.75rem;
+}
+
+.article-meta-list {
+    margin-bottom: 1rem;
+}
+
+.article-meta-list .meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+    font-size: 14px;
+    color: #464646;
+}
+
+.article-meta-list .meta-item i {
+    opacity: 0.85;
+    color: #211e1e;
+}
+
+.article-tags .meta-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #211e1e;
+    margin-right: 0.25rem;
+}
+
+.article-tags .badge {
+    font-size: 12px;
+    font-weight: 500;
+    padding: 0.35rem 0.6rem;
+}
+
+.article-excerpt {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #464646;
+    margin-bottom: 0;
+}
+
+/* ---------- Contenu de l'article (sous les deux colonnes) ---------- */
+.blog-article-content {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 2px solid #f6f6f6;
+}
+
+.blog-article-content .article-body {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #464646;
+}
+
+.blog-article-content .article-body p {
+    margin-bottom: 1rem;
+}
+
+.blog-article-content .article-body h3 {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #211e1e;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.blog-article-content .article-body h3:first-child {
+    margin-top: 0;
+}
+
+/* ---------- Carte détail blog ---------- */
+.cardBlogDetail .card-body {
+    padding: 1.5rem;
+}
+
+/* ---------- Section articles similaires ---------- */
+
+
+.cardBlog .card-body h2 a {
+    color: #211e1e;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.cardBlog .card-body h2 a:hover {
+    color: #b6836e;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+    .blog-detail-meta {
+        padding-left: 0;
+        margin-top: 1.5rem;
+    }
+
+    .blog-detail-images {
+        position: static;
+    }
+
+    .article-title {
+        font-size: 28px;
+    }
+    .blog-main-image {
+       max-height: 350px;
+    }
+}
+
+@media (max-width: 768px) {
+    .blog-detail-images .thumbnail {
+        width: 56px;
+        height: 56px;
+    }
+
+    .article-title {
+        font-size: 24px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+    .blog-main-image {
+       max-height: 300px;
+    }
+}
+@media (max-width: 570px) {
+     .blog-main-image {
+       max-height: 250px;
+    }
+}

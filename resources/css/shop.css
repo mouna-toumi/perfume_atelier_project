@@ -1,0 +1,46 @@
+/* Boutique – same structure as home + style.css (cardProduct in style.css), Dior touch */
+.hero.shop-page .page-label,
+.shop-page .page-label {
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #211e1e;
+}
+
+.hero.shop-page .page-divider,
+.shop-page .page-divider {
+    width: 50px;
+    height: 1px;
+    background: #211e1e;
+}
+
+/* Products grid uses .cardProduct from style.css – no overrides needed */
+.shop-sidebar {
+    position: sticky;
+    top: 100px;
+}
+
+/* Séparation nette entre la navbar et le bloc titre + produits */
+.products {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.products .d-flex.justify-content-between.align-items-center {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+@media(max-width:1024px){
+    .shop-sidebar {
+        position: static;
+        margin-top: 2rem;
+    }
+}
+@media (max-width: 768px) {
+    .shop-hero .images img {
+        max-height: 200px !important;
+    }
+}

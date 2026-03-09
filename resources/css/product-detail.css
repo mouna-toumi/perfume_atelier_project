@@ -1,0 +1,244 @@
+/* Détails produit – style.css + home (Poppins, #211e1e, #b6836e, form-control, btn-primary/secondary) */
+.product-detail-page {
+    min-height: 60vh;
+}
+
+.product-detail-page .breadcrumb {
+    background: transparent;
+    padding: 0;
+}
+
+.product-detail-page .breadcrumb-item a {
+    color: #b6836e;
+    text-decoration: none;
+}
+
+.product-detail-page .breadcrumb-item a:hover {
+    color: #211e1e;
+}
+
+.product-detail-page .breadcrumb-item.active {
+    color: #464646;
+}
+
+.page-label {
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #211e1e;
+}
+
+.page-divider {
+    width: 50px;
+    height: 1px;
+    background: #211e1e;
+}
+
+.product-image-container {
+    position: sticky;
+    top: 100px;
+}
+
+.product-main-image {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    border: 2px solid #f6f6f6;
+    background: #fff;
+}
+
+.product-thumbnails {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.thumbnail {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 2px solid #f6f6f6;
+    transition: border-color 0.2s ease;
+    opacity: 0.85;
+}
+
+.thumbnail:hover,
+.thumbnail.active {
+    border-color: #b6836e;
+    opacity: 1;
+}
+
+.product-info {
+    padding-left: 2rem;
+}
+
+.product-title {
+    font-family: "Poppins", sans-serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #b6836e;
+    line-height: 1.2;
+    margin-bottom: 0.75rem;
+}
+
+.product-meta {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: #464646;
+}
+
+.product-price-section {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #f6f6f6;
+}
+
+.product-price {
+    font-family: "Open Sans", sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #211e1e;
+    margin-right: 0.5rem;
+}
+
+.product-tax {
+    font-size: 14px;
+    color: #464646;
+}
+
+.product-description p {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #464646;
+}
+
+.tasting-notes {
+    background: #f6f6f6;
+    border-radius: 0px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tasting-notes h3 {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #211e1e;
+    margin-bottom: 0.75rem;
+}
+
+.tasting-notes ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tasting-notes li {
+    margin-bottom: 0.4rem;
+    font-size: 14px;
+    color: #464646;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.quantity-btn {
+    width: 44px;
+    height: 44px;
+    border: 1px solid #707070;
+    background: #fff;
+    color: #211e1e;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quantity-btn:hover {
+    background: #211e1e;
+    color: #fff;
+    border-color: #211e1e;
+}
+
+.quantity-input {
+    width: 60px;
+    height: 44px;
+    border: 2px solid #707070;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: #211e1e;
+}
+
+.nav-tabs {
+    border-bottom: 2px solid #f6f6f6;
+}
+
+.nav-tabs .nav-link {
+    color: #464646;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 0.75rem 1rem;
+    font-weight: bold;
+    border-radius: 0;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #b6836e;
+}
+
+.nav-tabs .nav-link.active {
+    color: #b6836e;
+    border-bottom-color: #b6836e;
+    background: transparent;
+}
+
+.details-content p {
+    margin-bottom: 0.5rem;
+    font-size: 14px;
+    color: #464646;
+}
+
+.related-products {
+    border-top: 2px solid #f6f6f6;
+}
+
+@media (max-width: 1024px) {
+    .product-info {
+        padding-left: 0;
+        margin-top: 1.5rem;
+    }
+    .product-image-container {
+        position: static;
+    }
+    .product-title {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-price {
+        font-size: 22px;
+    }
+    .thumbnail {
+        width: 56px;
+        height: 56px;
+    }
+}

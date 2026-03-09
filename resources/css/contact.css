@@ -1,0 +1,119 @@
+/* Contact – style.css + home (section-title, form-control, btn-primary, same colors) */
+.page-label {
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #211e1e;
+}
+
+.page-divider {
+    width: 50px;
+    height: 1px;
+    background: #211e1e;
+}
+
+
+.contact-info-card .card-body {
+    padding: 2rem;
+}
+
+.contact-info-sticky {
+    position: sticky;
+    top: 100px;
+}
+
+.contact-info-card h2 {
+    color: #211e1e;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #211e1e;
+}
+
+.contact-info-card p,
+.contact-info-card a {
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    color: #2d2c2c;
+}
+
+.contact-info-card a {
+    text-decoration: underline;
+}
+
+@media(max-width:1024px) {
+
+    .contact-info-card p,
+    .contact-info-card a {
+        font-size: 12px;
+    }
+}
+
+/*-------------------------------
+contact-form-card
+---------------------------------*/
+.contact-form-card {
+    border-color: #f6f6f6;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 31px;
+    filter: drop-shadow(0px 3px 3px rgba(0, 0, 0, 0.16));
+    background: #ffffff;
+}
+.contact-form-card h2 {
+    color: #211e1e;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #211e1e;
+}
+
+.form-group-label {
+    font-family: "Poppins", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #211e1e;
+}
+
+.form-required-note {
+    font-family: "Open Sans", sans-serif;
+}
+
+.contact-privacy {
+    font-family: "Open Sans", sans-serif;
+    line-height: 1.6;
+    color: #464646;
+}
+
+
+.form-title {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #211e1e;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #b6836e;
+}
+
+.contact-form textarea.form-control {
+    min-height: 120px;
+}
+
+
+@media (max-width: 1024px) {
+
+    .contact-info,
+    .contact-info-sticky {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .contact-form-card .card-body,
+    .contact-info {
+        padding: 1.5rem;
+    }
+}

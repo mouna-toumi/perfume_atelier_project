@@ -1,0 +1,131 @@
+/**
+ * Christian Dior Parfums-inspired theme
+ * Luxury minimalist: black, white, cream, subtle gold
+ */
+:root {
+  --dior-black: #000000;
+  --dior-white: #ffffff;
+  --dior-cream: #f8f6f3;
+  --dior-cream-dark: #f0ebe3;
+  --dior-gold: #8b7355;
+  --dior-gold-light: #c4a574;
+  --dior-gray: #333333;
+  --dior-gray-light: #666666;
+  --dior-border: #e8e4df;
+  --dior-border-dark: #d4cfc8;
+  --dior-font-serif: "Playfair Display", "Times New Roman", serif;
+  --dior-font-sans: "Open Sans", "Helvetica Neue", sans-serif;
+  --dior-spacing: 5rem;
+  --dior-spacing-sm: 3rem;
+}
+
+.dior-page {
+  background-color: var(--dior-white);
+  color: var(--dior-gray);
+}
+
+.dior-bg-cream {
+  background-color: var(--dior-cream);
+}
+
+.dior-title {
+  font-family: var(--dior-font-serif);
+  font-weight: 400;
+  color: var(--dior-black);
+  letter-spacing: 0.02em;
+}
+
+.dior-title-lg {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.2;
+}
+
+.dior-title-md {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.dior-subtitle {
+  font-family: var(--dior-font-sans);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--dior-gray-light);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.dior-divider {
+  width: 60px;
+  height: 1px;
+  background: var(--dior-black);
+  margin: 1rem 0;
+}
+
+.dior-btn-outline {
+  border: 1px solid var(--dior-black);
+  background: transparent;
+  color: var(--dior-black);
+  font-family: var(--dior-font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.875rem 2rem;
+  border-radius: 0;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.dior-btn-outline:hover {
+  background: var(--dior-black);
+  color: var(--dior-white);
+  border-color: var(--dior-black);
+}
+
+.dior-btn-black {
+  border: 1px solid var(--dior-black);
+  background: var(--dior-black);
+  color: var(--dior-white);
+  font-family: var(--dior-font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.875rem 2rem;
+  border-radius: 0;
+  transition: opacity 0.3s ease;
+}
+
+.dior-btn-black:hover {
+  background: var(--dior-gray);
+  border-color: var(--dior-gray);
+  color: var(--dior-white);
+}
+
+.dior-form-control {
+  border: 1px solid var(--dior-border-dark);
+  border-radius: 0;
+  background: var(--dior-white);
+  font-size: 0.95rem;
+  padding: 0.75rem 1rem;
+}
+
+.dior-form-control:focus {
+  border-color: var(--dior-black);
+  box-shadow: 0 0 0 1px var(--dior-black);
+  outline: none;
+}
+
+.dior-section-padding {
+  padding-top: var(--dior-spacing);
+  padding-bottom: var(--dior-spacing);
+}
+
+.dior-related-border {
+  border-top: 1px solid var(--dior-border);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --dior-spacing: 3.5rem;
+    --dior-spacing-sm: 2rem;
+  }
+}
